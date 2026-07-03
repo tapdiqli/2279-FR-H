@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-deck-950: #05080f;
+  --color-deck-900: #0a0f1c;
+  --color-deck-850: #0f1626;
+  --color-deck-800: #141d31;
+  --color-grid: rgba(70, 220, 160, 0.1);
+  --color-turf-300: #6ff0b8;
+  --color-turf-400: #2ee08a;
+  --color-turf-500: #14b46b;
+  --color-signal: #ffcf3f;
+  --color-screen: #e8f2ee;
+  --color-dim: #7f93a8;
+  --color-panel-line: rgba(126, 147, 168, 0.2);
+  --font-ui: var(--font-ibm), system-ui, sans-serif;
+  --font-mono: var(--font-mono-ibm), ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+  background:
+    linear-gradient(var(--color-grid) 1px, transparent 1px) 0 0 / 100% 44px,
+    var(--color-deck-950);
+  color: var(--color-screen);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+.bay {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+  padding-inline: 1rem;
+}
+@media (min-width: 768px) {
+  .bay {
+    padding-inline: 1.75rem;
+  }
+}
+
+.panel {
+  background: linear-gradient(180deg, var(--color-deck-850), var(--color-deck-900));
+  border: 1px solid var(--color-panel-line);
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
+
+.chip {
+  border: 1px solid var(--color-panel-line);
+  border-radius: 6px;
+}
+
+.no-bars::-webkit-scrollbar {
+  display: none;
+}
+.no-bars {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
